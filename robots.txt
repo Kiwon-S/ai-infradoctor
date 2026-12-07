@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kiwon-s.github.io/ai-infradoctor/sitemap.xml
